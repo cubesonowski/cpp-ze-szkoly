@@ -2,66 +2,65 @@
 
 using namespace std;
 
-int main()
-{
-    int n;
+int main() {
+    int n{};
     cin >> n;
-    for (int i = 1; i <= n; i++){
+    for (int i = 1; i <= n; i++) {
         int j = 1;
-        if (i >= 3){
-            if (i == n){
+        if (i >= 3) {
+            if (i == n) {
                 do {
                     cout << "*";
                     j++;
                 } while (j <= n);
             } else {
                 cout << "*";
-                for (int a = 0; a<=i-3; a++){
+                for (int a = 0; a <= i - 3; a++) {
                     cout << " ";
                 }
                 cout << "*";
             }
         } else {
-            while (j <= i){
+            while (j <= i) {
                 cout << "*";
                 j++;
             }
         }
-        cout << endl;
+        cout << '\n';
     }
 
-    cout << endl;
+    cout << '\n';
 
-    for (int i = 1; i <= n; i++){
+    for (int i = 1; i <= n; i++) {
         int j = 1;
-        if (i >= 3){
-            if (i == n){
+        if (i >= 3) {
+            if (i == n) {
                 do {
                     cout << "*";
                     j++;
                 } while (j <= n);
             } else {
-            while (j <= n-i){
-                cout << " ";
-                j++;
-            }
-            cout << "*";
-            for (int a = 0; a<=i-3; a++){
-                cout << " ";
-            }
-            cout << "*";
+                while (j <= n - i) {
+                    cout << " ";
+                    j++;
+                }
+                cout << "*";
+                for (int a = 0; a <= i - 3; a++) {
+                    cout << " ";
+                }
+                cout << "*";
             }
         } else {
-            while (j <= n-i){
+            while (j <= n - i) {
                 cout << " ";
                 j++;
             }
             j = 1;
-            while (j <= i){
+            while (j <= i) {
                 cout << "*";
                 j++;
             }
         }
-        cout << endl;
+        cout << '\n';
     }
 }

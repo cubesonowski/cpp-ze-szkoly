@@ -2,15 +2,13 @@
 
 using namespace std;
 
-int main()
-{
-    int a = 0;
-    int suma = 0;
-    int b = 0;
-    int c = 0;
-
+int main() {
+    int suma{};
+    int b{};
+    int c{};
     do {
         cout << "Podaj liczbe: ";
+        int a{};
         cin >> a;
         if (c == a) {
             return 0;
