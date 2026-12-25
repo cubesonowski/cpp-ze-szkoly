@@ -1,20 +1,20 @@
-#include <iostream>
 #include <fstream>
+#include <iostream>
 #include <string>
 
 using namespace std;
 
-int main()
-{
+int main() {
     ifstream in;
     ofstream out;
     in.open("liczby.txt");
-    out.open("wynik.txt");
+    out.open("wyniki/wynik1.txt");
 
     string wiersz;
-    int iter = 1, liczba;
+    int iter = 1;
+    int liczba{};
 
-    while(!in.eof()){
+    while (!in.eof()) {
         in >> liczba;
         if (liczba < 1000) {
             out << liczba << "\n";
