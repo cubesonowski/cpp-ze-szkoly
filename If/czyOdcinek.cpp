@@ -2,11 +2,12 @@
 
 using namespace std;
 
-int main()
-{
-    double x;
-    cout << "Podaj dlugosc odcinka: " << endl;
+int main() {
+    cout << "Podaj dlugosc odcinka:\n";
+
+    double x{};
     cin >> x;
+
     if (x > 0) {
         cout << "Podales liczbe dodatnia. \nDobrze bo ma to byc dlugosc odcinka. \nMozesz narysowac odcinek. \nDziekuje za myslenie i pomoc w podawaniu odpowiednich danych!";
     } else {

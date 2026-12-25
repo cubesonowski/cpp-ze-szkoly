@@ -2,12 +2,13 @@
 
 using namespace std;
 
-int main()
-{
-    int x;
-    cout << "Podaj liczbe: " << endl;
+int main() {
+    cout << "Podaj liczbe:\n";
+
+    int x{};
     cin >> x;
-    if (x > 0){
+
+    if (x > 0) {
         cout << "Liczba jest dodatnia" << endl;
     } else {
         cout << "Liczba jest ujemna" << endl;
