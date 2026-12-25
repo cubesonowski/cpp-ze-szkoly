@@ -2,13 +2,12 @@
 
 using namespace std;
 
-//Wzór ogólny B=A*x
-//referencja int jajo(&a), wartosc int koko(a)
+// Wzór ogólny B=A*x
 
-void rownanie(float a, float b){
-    if (a!=0){
-        cout << "Rownanie ma jedno rozwiazanie: " << b/a;
-    } else if (a == 0 && b == 0){
+void rownanie(float a, float b) {
+    if (a != 0) {
+        cout << "Rownanie ma jedno rozwiazanie: " << b / a;
+    } else if (a == 0 && b == 0) {
         cout << "Rownanie ma nieskonczenie wiele rozwiazan";
     } else {
         cout << "Rozwiazanie nie ma rozwiazan";
@@ -16,11 +15,16 @@ void rownanie(float a, float b){
 }
 
 int main() {
-    float a, b;
     cout << "Podaj a" << endl;
+
+    float a{};
     cin >> a;
+
     cout << "Podaj b" << endl;
+
+    float b{};
     cin >> b;
-    rownanie(a,b);
+
+    rownanie(a, b);
     return 0;
 }

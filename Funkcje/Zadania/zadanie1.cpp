@@ -2,12 +2,9 @@
 
 using namespace std;
 
-float poleTroj(float a, float h) {
-    return 0.5*a*h;
-}
+float poleTroj(float a, float h) { return 0.5 * a * h; }
 
-int main()
-{
+int main() {
     cout << poleTroj(4, 6);
     return 0;
 }
