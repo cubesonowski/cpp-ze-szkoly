@@ -4,19 +4,19 @@ using namespace std;
 
 const int w = 3;
 
-void tablice(unsigned int n, int tab1[], int tab2[], int tab3[]) {
+void tablice(int n, int tab1[], int tab2[], int tab3[]) {
     for (int i = 0; i < n; ++i) {
         tab3[i] = tab1[i] + tab2[i];
     }
 }
 
-void tablice1(unsigned int n, int tab1[], int tab2[], int tab3[]) {
+void tablice1(int n, int tab1[], int tab2[], int tab3[]) {
     for (int i = 0; i < n; ++i) {
         tab3[i] = (tab1[i] > tab2[i] ? tab1[i] : tab2[i]);
     }
 }
 
-void tablice2(unsigned int n, int tab1[], int tab2[], int tab3[]) {
+void tablice2(int n, int tab1[], int tab2[], int tab3[]) {
     for (int i = 0; i < n; ++i) {
         tab2[i] = tab1[i];
     }
@@ -28,12 +28,12 @@ void tablice2(unsigned int n, int tab1[], int tab2[], int tab3[]) {
     }
 }
 
-void pokazTablice(unsigned int n, int tab[]) {
-    cout << "Tablica" << endl;
+void pokazTablice(int tab[]) {
+    cout << "Tablica\n";
     for (int i = 0; i < w; ++i) {
         cout << tab[i] << " ";
     }
-    cout << endl;
+    cout << '\n';
 }
 
 int main() {
@@ -43,20 +43,20 @@ int main() {
         cin >> tab2[i];
         cin >> tab3[i];
     }
-    pokazTablice(w, tab1);
-    pokazTablice(w, tab2);
-    pokazTablice(w, tab3);
+    pokazTablice(tab1);
+    pokazTablice(tab2);
+    pokazTablice(tab3);
     tablice(w, tab1, tab2, tab3);
-    pokazTablice(w, tab1);
-    pokazTablice(w, tab2);
-    pokazTablice(w, tab3);
+    pokazTablice(tab1);
+    pokazTablice(tab2);
+    pokazTablice(tab3);
     tablice1(w, tab1, tab2, tab3);
-    pokazTablice(w, tab1);
-    pokazTablice(w, tab2);
-    pokazTablice(w, tab3);
+    pokazTablice(tab1);
+    pokazTablice(tab2);
+    pokazTablice(tab3);
     tablice2(w, tab1, tab2, tab3);
-    pokazTablice(w, tab1);
-    pokazTablice(w, tab2);
-    pokazTablice(w, tab3);
+    pokazTablice(tab1);
+    pokazTablice(tab2);
+    pokazTablice(tab3);
     return 0;
 }
